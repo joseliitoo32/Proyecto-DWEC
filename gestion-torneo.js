@@ -1,4 +1,7 @@
-
+  // Alumno 1: Oscar Amaya
+  // Alumno 2: José Antonio Marchante
+  // Alumno 3: Roberto Pinto
+  // Alumno 4: Jaime
 
   // ==========================================
   // ESTADO GLOBAL DE LA APLICACIÓN (EN MEMORIA)
